@@ -264,3 +264,73 @@ solutions. A parallel has sometimes been proposed with the Necker
 cube, the representation of a cube seen in perspective with no depth
 cue (figure 1).
 
+The drawing is “ambiguous” in that no cue makes it possible to
+determine which side of the cube is in front and which side is at the
+back. However, it was noticed by Necker (and others before him) that
+humans naturally select one of the representations so that it makes
+sense and is coherent with the image of a cube in nature. Both
+interpretations, that is to say two different cubes, can be seen
+alternately, but they cannot both be considered simultaneously, since
+this would violate predefined conceptions embedded in the brain. One
+can also think about Escher’s asymmetrical drawings that take
+advantage of quirks of perception and perspective: these images are
+largely based on representations that violate our pre-conceived
+representations of space.
+
+These examples should remind us that the brain is able to interpret
+(and sometimes correct) perceptions in accordance with predefined
+schemas. Without going into too many details, this theory is also in
+line with the notion of Gestalt, which refers to the idea that the brain
+interprets a whole from its parts and a part from the whole. Applied to
+language, this means that the meaning of a word is largely determined
+by the larger context, which itself depends on the meaning of the
+words it is composed of. There is a dynamic co-construction of
+interpretation in the brain that is absolutely natural and unconscious.3
+Consequences for Machine Translation
+We have seen in this chapter that the main issue for natural language
+processing is ambiguity: it is simply difficult to determine the meaning
+of a word. Meaning depends on context, but the notion of context is
+itself also vague and ambiguous.
+
+We should add that determining the number of meanings per word
+(what is generally called word sense) is also an open issue, since from
+one dictionary to another, the number of word senses differs: some
+dictionaries are more precise and contain a more fine-grained
+description of meaning, while others prefer to limit the number of
+senses per word, depending on their conceptual choices and on their
+intended readership.
+
+Despite these issues, it has been generally assumed that in order to
+produce high-quality translations, one must first provide a precise and
+accurate description of the meaning of sentences. Advances in
+machine translation were then linked to the progress made in text
+understanding, which largely drove the field for several years, as we
+will see in the following chapters. However, these hypotheses are
+called into question: statistical approaches can make use of large
+quantities of text available on the web and calculate possible
+equivalencies between language without using any predefined
+dictionaries or high-level formalisms. In subsequent chapters (see,
+especially, chapters 9 to 12), we will discuss how accurate these models
+are and to what extent they avoid (or integrate) semantic information
+
+## Artificial and Natural Systems
+A much-debated question in the field of machine translation is the
+extent to which artificial systems should reproduce the strategies used
+by humans for translating. In other words, can we learn something
+from observing the working practices of professional translators?
+
+This is another hard question, and the first thing to stress is that we
+do not know much about the cognitive processes involved in the have described in detail the different approaches considered in the
+domain.
+
+# Notes
+1. One should note however that very recent advances in the field,
+based on deep learning, try to avoid translating isolated groups of
+words and consider instead the whole sentence directly.
+2. https://wordnet.princeton.edu.
+3. Advertising often plays with ambiguity and double meaning (for
+example in a slogan like “Trust Sleepy’s, for the rest of your life,”
+where “rest” refers both to the act of resting and to what remains of
+your life). Most people will not immediately see the double
+meaning, which means that humans are naturally prone to select
+one interpretation and not even consider alternate solutions.
