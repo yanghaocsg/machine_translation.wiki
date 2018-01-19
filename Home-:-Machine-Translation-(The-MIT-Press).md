@@ -111,6 +111,7 @@ commercial situation of the field as well as its main actors worldwide
 a commercial point of view, we think it is important to address industrial issues since machine translation is now a key technology for telecommunications. Lastly, we conclude with some observations on
 the current state of the field (chapter 15) and provide some references
 for further reading.
+
 ##　Notes
 1. The Hitchhiker’s Guide to the Galaxy was originally a radio comedy
 broadcast (1978) before giving birth to different adaptations,
