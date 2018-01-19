@@ -189,6 +189,7 @@ learning approaches thus have the potential to give considerably more
 precise results.
 
 ##　Quick Historical Overview
+
 The history of machine translation can be summarized as follows:
 Until the 1940s, some researchers thought about the problem of
 the automation of translation, but these pioneering studies were　
