@@ -138,6 +138,7 @@ information, which is of course highly challenging and simply goes
 beyond the current state of the art.
 
 ##　The Revolution of Statistical Machine Translation Systems
+
 The classification of machine translation systems provided in the
 previous section is challenged by new approaches that have appeared
 since the early 1990s. The availability of huge quantities of text,
@@ -187,7 +188,7 @@ attempts to tackle the problem directly at the sentence level. Deep
 learning approaches thus have the potential to give considerably more
 precise results.
 
-＃＃　Quick Historical Overview
+##　Quick Historical Overview
 The history of machine translation can be summarized as follows:
 Until the 1940s, some researchers thought about the problem of
 the automation of translation, but these pioneering studies were　
